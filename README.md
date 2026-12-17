@@ -1,7 +1,7 @@
 # Aza Guard rule updates
 
 This repository only hosts releases of the detection rules of
-[Aza Guard](https://azasec.com), an antivirus for Linux by AzaSec.
+Aza Guard, an antivirus for Linux by AzaSec.
 
 Each release holds three files:
 
